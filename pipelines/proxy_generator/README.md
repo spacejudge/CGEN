@@ -40,8 +40,8 @@ The verifier allows a difference of at most one frame.
 
 ## Tests
 
-Run the unit tests from the repository root:
+Install pytest, then run the unit tests from the repository root:
 
 ```bash
-python3 -m unittest discover -s pipelines/proxy_generator -p 'test_*.py'
+python3 -m pytest pipelines/proxy_generator/test_proxy_generator.py
 ```
